@@ -1,0 +1,21 @@
+﻿# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and artifacts
+data/
+artifacts/
+mlruns/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
